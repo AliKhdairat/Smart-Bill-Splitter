@@ -11,6 +11,9 @@ A Java Swing desktop application that helps users split bills equally or unequal
 - Shared order support
 - Service and tax calculation
 - Payment balancing (who should pay / who should receive)
+- Automatic order renumbering
+- Dynamic person and order validation
+- Real-time order sharing updates
 
 ## Technologies
 
